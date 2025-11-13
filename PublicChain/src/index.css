@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Lightweight fallback styles if Tailwind fails to load */
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background-color: #f8fafc;
+  color: #111827;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+/* Use Tailwind utility classes in your JSX/HTML (e.g. className="bg-white text-gray-800"). */
